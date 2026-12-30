@@ -1,0 +1,18 @@
+[
+  {
+    "title": "首頁與文章進場",
+    "text": "IntersectionObserver 只在元素第一次相交時加動畫類別，之後取消觀察。文字預設可見；API 不存在時直接閱讀。"
+  },
+  {
+    "title": "時序閱讀進度",
+    "text": "捲動事件排入 requestAnimationFrame，更新進度線的 scaleX。頁面離開就移除監聽，進度線不提供獨佔資訊。"
+  },
+  {
+    "title": "卡片、路由與按鈕",
+    "text": "卡片在滑鼠或鍵盤操作時提供視覺回饋；路由進場用短淡入，不等待退場。首頁 CTA 的磁吸只在精細指標裝置啟用，觸控仍用一般按鈕。"
+  },
+  {
+    "title": "現場如何證明降級？",
+    "text": "Chrome DevTools → Rendering → prefers-reduced-motion: reduce。前後比較同一頁面，確認動畫、進度動態和磁吸關閉，但選單、時序、閱讀、PDF 都可用。"
+  }
+]

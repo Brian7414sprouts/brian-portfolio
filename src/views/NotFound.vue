@@ -1,0 +1,1 @@
+<template><section class="band"><p class="eyebrow">404 / NOT FOUND</p><h1>找不到這個頁面</h1><p>這個網址可能已調整。你可以從作品展間或技術分享重新開始。</p><div class="actions"><RouterLink class="button primary" to="/projects">返回作品展間</RouterLink><RouterLink class="button" to="/lab">查看技術分享</RouterLink></div></section></template>
